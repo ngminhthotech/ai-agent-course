@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s02",
+  "title": "Mục tiêu bài học",
+  "text": "Sau video này, bạn sẽ nói được AI Agent là gì. Và phân biệt được agent với hai cách tự động hóa quen thuộc khác."
+ },
+ {
+  "id": "s03",
+  "title": "AI Agent là gì?",
+  "text": "Tác tử AI, hay AI Agent, là một hệ thống mà trong đó, AI được giao một mục tiêu. Được cấp công cụ để làm việc thật. Và tự quyết định bước làm tiếp theo. Agent làm cho đến khi xong việc, hoặc đến khi gặp tình huống cần chuyển cho con người. Nói ngắn gọn: agent không chỉ trả lời. Agent làm việc."
+ },
+ {
+  "id": "s04",
+  "title": "Ba dấu hiệu nhận biết",
+  "text": "Có ba dấu hiệu giúp bạn nhận ra một agent. Thứ nhất, có mục tiêu. Agent được giao một việc cần hoàn thành, chứ không chỉ một câu hỏi cần trả lời. Thứ hai, có hành động. Agent dùng công cụ để làm việc thật: đọc email, ghi bảng tính, gửi tin nhắn, tạo báo cáo. Thứ ba, có tự chủ. Agent tự xem xét tình hình, rồi chọn bước làm tiếp theo, thay vì đi theo một kịch bản cố định."
+ },
+ {
+  "id": "s05",
+  "title": "Hình dung: một nhân viên mới",
+  "text": "Cách dễ nhất để hình dung agent, là nghĩ đến một nhân viên mới. Người này được giao nhiệm vụ, được cấp đồ nghề, và làm theo bản mô tả công việc. Việc trong phạm vi, họ tự xử lý. Việc vượt quyền, họ báo lại cấp trên. Suốt khóa học này, bạn sẽ học cách làm cấp trên của nhân viên đặc biệt đó: giao đúng việc, dặn rõ cách làm, đặt giới hạn, và kiểm tra kết quả."
+ },
+ {
+  "id": "s06",
+  "title": "Cách 1: AI hỏi đáp",
+  "text": "Bây giờ, hãy đặt agent cạnh hai cách tự động hóa mà bạn có thể đã biết. Cách thứ nhất là AI hỏi đáp. Bạn hỏi, AI trả lời, rồi dừng. AI hiểu nội dung, nhưng không tự làm gì cả. Muốn dùng kết quả, bạn phải tự chép, tự gửi."
+ },
+ {
+  "id": "s07",
+  "title": "Cách 2: Tự động hóa theo quy tắc",
+  "text": "Cách thứ hai là tự động hóa theo quy tắc. Phần mềm chạy một chuỗi bước cố định. Ví dụ: đúng tám giờ sáng, gửi cùng một tin nhắc cho mọi khách hàng. Cách này làm việc đều đặn, nhưng không hiểu nội dung. Gặp tình huống nằm ngoài quy tắc, nó đành bó tay."
+ },
+ {
+  "id": "s08",
+  "title": "Cách 3: AI Agent",
+  "text": "Cách thứ ba là AI Agent. Vừa hiểu nội dung, vừa tự hành động. Agent đọc từng tin nhắn của khách. Câu hỏi thường gặp, agent tự trả lời. Khiếu nại, agent chuyển cho người phụ trách. Cuối ngày, agent gửi báo cáo. Gặp tình huống mới, agent vẫn xử lý được, nhưng chỉ trong phạm vi bạn cho phép."
+ },
+ {
+  "id": "s09",
+  "title": "Kết hợp cả ba",
+  "text": "Ba cách này không loại trừ nhau. Trong thực tế, doanh nghiệp thường kết hợp. Những bước cố định, không cần hiểu nội dung, thì dùng tự động hóa theo quy tắc, vì rẻ và ổn định. Những bước cần đọc hiểu, phân loại, hay soạn thảo, thì giao cho agent."
+ },
+ {
+  "id": "s10",
+  "title": "Ghi nhớ",
+  "text": "Hãy ghi nhớ. Agent là AI có mục tiêu, có công cụ, và tự chọn bước làm. Agent khác AI hỏi đáp, vì nó tự hành động. Và khác tự động hóa theo quy tắc, vì nó hiểu nội dung."
+ },
+ {
+  "id": "s11",
+  "title": "Câu hỏi suy ngẫm",
+  "text": "Trước buổi học, bạn hãy nghĩ về một việc mình làm hằng tuần. Phần nào là bước cố định? Phần nào cần đọc hiểu và ra quyết định? Hẹn gặp bạn trên lớp."
+ },
+ {
+  "id": "s12",
+  "title": "Kết thúc",
+  "text": "Vậy là chúng ta vừa đi hết bài học về AI Agent. Bạn đã biết agent là AI có mục tiêu, có công cụ, và tự chọn bước làm. Ở video tiếp theo, chúng ta sẽ xem agent làm việc theo vòng như thế nào: quan sát, suy xét, hành động, rồi đánh giá. Cùng với đó là ba mức độ tự chủ của agent. Cảm ơn bạn đã theo dõi. Hẹn gặp lại bạn ở video tiếp theo."
+ }
+]

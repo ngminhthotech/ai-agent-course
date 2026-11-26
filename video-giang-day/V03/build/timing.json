@@ -1,0 +1,365 @@
+[
+ {
+  "id": "s02",
+  "title": "Mục tiêu bài học",
+  "dur": 7.2,
+  "mode": "sil",
+  "sents": [
+   {
+    "t": "Sau video này, bạn sẽ nói được AI Agent là gì.",
+    "a": 0,
+    "b": 3.31
+   },
+   {
+    "t": "Và phân biệt được agent với hai cách tự động hóa quen thuộc khác.",
+    "a": 3.31,
+    "b": 7.2
+   }
+  ]
+ },
+ {
+  "id": "s03",
+  "title": "AI Agent là gì?",
+  "dur": 18.72,
+  "mode": "sil",
+  "sents": [
+   {
+    "t": "Tác tử AI, hay AI Agent, là một hệ thống mà trong đó, AI được giao một mục tiêu.",
+    "a": 0,
+    "b": 5.49
+   },
+   {
+    "t": "Được cấp công cụ để làm việc thật.",
+    "a": 5.49,
+    "b": 7.57
+   },
+   {
+    "t": "Và tự quyết định bước làm tiếp theo.",
+    "a": 7.57,
+    "b": 9.74
+   },
+   {
+    "t": "Agent làm cho đến khi xong việc, hoặc đến khi gặp tình huống cần chuyển cho con người.",
+    "a": 9.74,
+    "b": 14.38
+   },
+   {
+    "t": "Nói ngắn gọn: agent không chỉ trả lời.",
+    "a": 14.38,
+    "b": 17.19
+   },
+   {
+    "t": "Agent làm việc.",
+    "a": 17.19,
+    "b": 18.72
+   }
+  ]
+ },
+ {
+  "id": "s04",
+  "title": "Ba dấu hiệu nhận biết",
+  "dur": 24.552,
+  "mode": "sil",
+  "sents": [
+   {
+    "t": "Có ba dấu hiệu giúp bạn nhận ra một agent.",
+    "a": 0,
+    "b": 2.41
+   },
+   {
+    "t": "Thứ nhất, có mục tiêu.",
+    "a": 2.41,
+    "b": 4.25
+   },
+   {
+    "t": "Agent được giao một việc cần hoàn thành, chứ không chỉ một câu hỏi cần trả lời.",
+    "a": 4.25,
+    "b": 8.63
+   },
+   {
+    "t": "Thứ hai, có hành động.",
+    "a": 8.63,
+    "b": 10.63
+   },
+   {
+    "t": "Agent dùng công cụ để làm việc thật: đọc email, ghi bảng tính, gửi tin nhắn, tạo báo cáo.",
+    "a": 10.63,
+    "b": 16.7
+   },
+   {
+    "t": "Thứ ba, có tự chủ.",
+    "a": 16.7,
+    "b": 18.78
+   },
+   {
+    "t": "Agent tự xem xét tình hình, rồi chọn bước làm tiếp theo, thay vì đi theo một kịch bản cố định.",
+    "a": 18.78,
+    "b": 24.55
+   }
+  ]
+ },
+ {
+  "id": "s05",
+  "title": "Hình dung: một nhân viên mới",
+  "dur": 21.96,
+  "mode": "sil",
+  "sents": [
+   {
+    "t": "Cách dễ nhất để hình dung agent, là nghĩ đến một nhân viên mới.",
+    "a": 0,
+    "b": 3.36
+   },
+   {
+    "t": "Người này được giao nhiệm vụ, được cấp đồ nghề, và làm theo bản mô tả công việc.",
+    "a": 3.36,
+    "b": 7.92
+   },
+   {
+    "t": "Việc trong phạm vi, họ tự xử lý.",
+    "a": 7.92,
+    "b": 10.48
+   },
+   {
+    "t": "Việc vượt quyền, họ báo lại cấp trên.",
+    "a": 10.48,
+    "b": 13.06
+   },
+   {
+    "t": "Suốt khóa học này, bạn sẽ học cách làm cấp trên của nhân viên đặc biệt đó: giao đúng việc, dặn rõ cách làm, đặt giới hạn, và kiểm tra kết quả.",
+    "a": 13.06,
+    "b": 21.96
+   }
+  ]
+ },
+ {
+  "id": "s06",
+  "title": "Cách 1: AI hỏi đáp",
+  "dur": 15.312,
+  "mode": "sil",
+  "sents": [
+   {
+    "t": "Bây giờ, hãy đặt agent cạnh hai cách tự động hóa mà bạn có thể đã biết.",
+    "a": 0,
+    "b": 4.18
+   },
+   {
+    "t": "Cách thứ nhất là AI hỏi đáp.",
+    "a": 4.18,
+    "b": 6.06
+   },
+   {
+    "t": "Bạn hỏi, AI trả lời, rồi dừng.",
+    "a": 6.06,
+    "b": 8.88
+   },
+   {
+    "t": "AI hiểu nội dung, nhưng không tự làm gì cả.",
+    "a": 8.88,
+    "b": 11.81
+   },
+   {
+    "t": "Muốn dùng kết quả, bạn phải tự chép, tự gửi.",
+    "a": 11.81,
+    "b": 15.31
+   }
+  ]
+ },
+ {
+  "id": "s07",
+  "title": "Cách 2: Tự động hóa theo quy tắc",
+  "dur": 14.88,
+  "mode": "sil",
+  "sents": [
+   {
+    "t": "Cách thứ hai là tự động hóa theo quy tắc.",
+    "a": 0,
+    "b": 2.31
+   },
+   {
+    "t": "Phần mềm chạy một chuỗi bước cố định.",
+    "a": 2.31,
+    "b": 4.56
+   },
+   {
+    "t": "Ví dụ: đúng tám giờ sáng, gửi cùng một tin nhắc cho mọi khách hàng.",
+    "a": 4.56,
+    "b": 8.82
+   },
+   {
+    "t": "Cách này làm việc đều đặn, nhưng không hiểu nội dung.",
+    "a": 8.82,
+    "b": 11.76
+   },
+   {
+    "t": "Gặp tình huống nằm ngoài quy tắc, nó đành bó tay.",
+    "a": 11.76,
+    "b": 14.88
+   }
+  ]
+ },
+ {
+  "id": "s08",
+  "title": "Cách 3: AI Agent",
+  "dur": 19.104,
+  "mode": "sil",
+  "sents": [
+   {
+    "t": "Cách thứ ba là AI Agent.",
+    "a": 0,
+    "b": 1.79
+   },
+   {
+    "t": "Vừa hiểu nội dung, vừa tự hành động.",
+    "a": 1.79,
+    "b": 4.28
+   },
+   {
+    "t": "Agent đọc từng tin nhắn của khách.",
+    "a": 4.28,
+    "b": 6.33
+   },
+   {
+    "t": "Câu hỏi thường gặp, agent tự trả lời.",
+    "a": 6.33,
+    "b": 9.0
+   },
+   {
+    "t": "Khiếu nại, agent chuyển cho người phụ trách.",
+    "a": 9.0,
+    "b": 11.67
+   },
+   {
+    "t": "Cuối ngày, agent gửi báo cáo.",
+    "a": 11.67,
+    "b": 14.17
+   },
+   {
+    "t": "Gặp tình huống mới, agent vẫn xử lý được, nhưng chỉ trong phạm vi bạn cho phép.",
+    "a": 14.17,
+    "b": 19.1
+   }
+  ]
+ },
+ {
+  "id": "s09",
+  "title": "Kết hợp cả ba",
+  "dur": 14.64,
+  "mode": "sil",
+  "sents": [
+   {
+    "t": "Ba cách này không loại trừ nhau.",
+    "a": 0,
+    "b": 1.76
+   },
+   {
+    "t": "Trong thực tế, doanh nghiệp thường kết hợp.",
+    "a": 1.76,
+    "b": 4.28
+   },
+   {
+    "t": "Những bước cố định, không cần hiểu nội dung, thì dùng tự động hóa theo quy tắc, vì rẻ và ổn định.",
+    "a": 4.28,
+    "b": 9.94
+   },
+   {
+    "t": "Những bước cần đọc hiểu, phân loại, hay soạn thảo, thì giao cho agent.",
+    "a": 9.94,
+    "b": 14.64
+   }
+  ]
+ },
+ {
+  "id": "s10",
+  "title": "Ghi nhớ",
+  "dur": 11.904,
+  "mode": "sil",
+  "sents": [
+   {
+    "t": "Hãy ghi nhớ.",
+    "a": 0,
+    "b": 1.03
+   },
+   {
+    "t": "Agent là AI có mục tiêu, có công cụ, và tự chọn bước làm.",
+    "a": 1.03,
+    "b": 5.4
+   },
+   {
+    "t": "Agent khác AI hỏi đáp, vì nó tự hành động.",
+    "a": 5.4,
+    "b": 8.48
+   },
+   {
+    "t": "Và khác tự động hóa theo quy tắc, vì nó hiểu nội dung.",
+    "a": 8.48,
+    "b": 11.9
+   }
+  ]
+ },
+ {
+  "id": "s11",
+  "title": "Câu hỏi suy ngẫm",
+  "dur": 9.0,
+  "mode": "sil",
+  "sents": [
+   {
+    "t": "Trước buổi học, bạn hãy nghĩ về một việc mình làm hằng tuần.",
+    "a": 0,
+    "b": 3.14
+   },
+   {
+    "t": "Phần nào là bước cố định?",
+    "a": 3.14,
+    "b": 4.86
+   },
+   {
+    "t": "Phần nào cần đọc hiểu và ra quyết định?",
+    "a": 4.86,
+    "b": 7.23
+   },
+   {
+    "t": "Hẹn gặp bạn trên lớp.",
+    "a": 7.23,
+    "b": 9.0
+   }
+  ]
+ },
+ {
+  "id": "s12",
+  "title": "Kết thúc",
+  "dur": 22.368,
+  "mode": "sil",
+  "sents": [
+   {
+    "t": "Vậy là chúng ta vừa đi hết bài học về AI Agent.",
+    "a": 0,
+    "b": 2.64
+   },
+   {
+    "t": "Bạn đã biết agent là AI có mục tiêu, có công cụ, và tự chọn bước làm.",
+    "a": 2.64,
+    "b": 7.65
+   },
+   {
+    "t": "Ở video tiếp theo, chúng ta sẽ xem agent làm việc theo vòng như thế nào: quan sát, suy xét, hành động, rồi đánh giá.",
+    "a": 7.65,
+    "b": 15.06
+   },
+   {
+    "t": "Cùng với đó là ba mức độ tự chủ của agent.",
+    "a": 15.06,
+    "b": 18.03
+   },
+   {
+    "t": "Cảm ơn bạn đã theo dõi.",
+    "a": 18.03,
+    "b": 19.76
+   },
+   {
+    "t": "Hẹn gặp lại bạn ở video tiếp theo.",
+    "a": 19.76,
+    "b": 22.37
+   }
+  ]
+ }
+]

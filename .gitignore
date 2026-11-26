@@ -1,0 +1,8 @@
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+~$*
+# khung hình avatar tách từ intro (tạo lại bằng ffmpeg)
+video-giang-day/*/build/av/
+video-giang-day/*/build/page_built.html
